@@ -22,7 +22,7 @@
 # Session Control: A while(true) loop keeps the session active until the user explicitly chooses the "Cancel Transaction" option.
 
 
-# Technical Implementation Details
+# 3. Technical Implementation Details
 # Time & Date API: Utilizes java.time.LocalDate and LocalTime to provide a professional transaction header.
 # Thread Handling: Uses Thread.sleep(3000) to simulate the "reading card" phase, enhancing the realism of the simulation.
 # AWT Toolkit: Employs Toolkit.getDefaultToolkit().beep() to provide audio cues once the "card" is processed.
